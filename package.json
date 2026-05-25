@@ -1,0 +1,17 @@
+{
+  "name": "reference-organizer",
+  "type": "module",
+  "scripts": {
+    "start": "bun run main.ts",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@types/bun": "1",
+    "typescript": "5"
+  },
+  "dependencies": {
+    "@elysia/cors": "^1.4.2",
+    "elysia": "1",
+    "telegraf": "^4.16.3"
+  }
+}
